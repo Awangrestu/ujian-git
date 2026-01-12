@@ -1,0 +1,603 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/*SLide home */
+
+.body1{
+    background-image: url(img/ALUNALUNTUGU1.jpg);
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: multiply;
+    background-size: cover;
+    background-position: center;
+    height: 125vh;
+    width: 100%;
+}
+
+nav{
+    justify-content: space-between;
+    display: flex;
+    padding: 20px;
+    border-bottom: 2px solid;
+    backdrop-filter: blur(2px);
+    box-shadow: 2px 2px 7px;
+}
+
+ul{
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+ul li a{
+    text-decoration: none;
+    color: #ffffff;
+    text-shadow: 2px 2px 3px rgb(0, 0, 0);
+    font-weight: bold;
+}
+
+ul li{
+    list-style: none;
+}
+
+.welcome{
+    width: 700px;
+    height: 200px;   
+    border-radius: 10px;
+    text-align: center;
+    line-height: 25px;
+    margin-bottom: 50px;
+}
+
+
+.welcome h1{
+    background: linear-gradient(rgb(255, 255, 255), rgb(203, 164, 24)) rgb(232, 232, 81) ;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding: 10px;
+}
+
+.welcome p{
+    color: rgb(255, 255, 255);
+}
+
+.awal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 80px;
+    
+}
+
+.img2{
+    background-color: rgba(13, 15, 8, 0.7);
+    box-shadow: 0 0 10px black;
+    border-radius: 10px;
+    width: 250px;
+    height: 350px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+.img2 img{
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.ada{
+    margin-top: 50px;
+    position: relative;
+    background-color: rgba(0, 0, 0, 0.6);
+    height: 45vh;
+    color: white;
+    padding: 30px;
+    justify-content: space-between;
+    
+}
+
+.knn{
+    margin: 20px;
+    display: flex;
+    line-height: 25px;
+}
+
+.knn-knn{
+    display: flex;
+    width: 55%;
+}
+
+.bg-img1{
+    background-image: url(img/kayutangan.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 200px;
+    transition: 0.5s ease;
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: multiply;
+}
+
+.bg-img1:hover{
+    width: 250px;
+    background-color: rgba(255, 255, 255, 0.582);
+    background-blend-mode: multiply;
+}
+
+.bg-img2{
+    background-image: url(img/jatimpark3.jpg);
+    background-size: cover;
+    width: 200px;
+    background-position: center;
+    transition: 0.8s ease;
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: multiply;
+}
+
+.bg-img2:hover{
+    width: 250px;
+    background-color: rgba(255, 255, 255, 0.582);
+    background-blend-mode: multiply;
+}
+
+.bg-img3{
+    background-image: url(img/cb.jpg);
+    background-size: cover;
+    width: 200px;
+    background-position: center;
+    transition: 0.8s ease;
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: multiply;
+}
+
+.bg-img3:hover{
+    width: 250px;
+    background-color: rgba(255, 255, 255, 0.582);
+    background-blend-mode: multiply;
+}
+
+.bg-img4{
+    background-image: url(img/noling.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 200px;
+    transition: 0.8s ease;
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: multiply;
+}
+
+.bg-img4:hover{
+    width: 250px;
+    background-color: rgba(255, 255, 255, 0.582);
+    background-blend-mode: multiply;
+}
+
+.bg-img1 a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 8px black;
+}
+.bg-img2 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 2px 8px rgb(255, 255, 255);
+}
+.bg-img3 a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    text-shadow: 2px 2px 8px rgb(255, 255, 255);
+}
+.bg-img4 a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 8px rgb(0, 0, 0);
+}
+
+.ini{
+    width: 15%;
+    margin-left: 10px;
+    background: linear-gradient(rgb(249, 249, 249), rgb(230, 246, 6));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 50px;
+}
+
+.bwh{
+    background-image: url(img/pmnnn.jpg);
+    background-color: rgba(0, 0, 0, 0.3);
+    background-blend-mode: multiply;
+    background-position: center;
+    background-size: cover;
+    height: 75vh;
+}
+
+.bwh-ats{
+    text-align: center;
+    padding-top: 50px;
+    color: white;
+    text-shadow: 2px 2px 10px black;
+}
+
+.wisata img{
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.wisata{
+    background-color: rgb(53, 49, 49);
+    width: 400px;
+    height: 370px;
+    text-align: center;
+    line-height: 40px;
+    box-shadow: 5px 5px 20px;
+}
+
+.wisata-isi h2{
+    color: rgb(255, 255, 255);
+}
+
+.wisata-isi a{
+    text-decoration: none;
+    color: white;
+    border: 2px solid;
+    padding: 20px;   
+    transition: 0.5s;
+}
+
+.wisata-isi a:hover{
+    background-color: white;
+    color: rgb(53, 49, 49);
+}
+
+.wisata-sm{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 40px;
+}
+
+.fot{
+    width: 100px;
+    line-height: 40px;
+}
+
+.fot a{
+    text-decoration: none;
+    color: white;
+}
+
+.fot-isi{
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.fot-isi a{
+    text-decoration: none;
+    color: white;
+}
+
+.fot-fot a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.fot-isi img{
+    width: 25px;
+    height: 25px;
+}
+
+.fot-fot2{
+    line-height: 50px;
+}
+
+footer{
+    background-color:rgba(0, 0, 0, 0.8);
+    background-image: url(img/batu.jpg);
+    background-blend-mode: multiply;
+    background-size: cover;
+    background-position: center;
+    height: 25vh;
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+}
+
+/*slide wisata */
+
+.body2{
+    background-image: url(img/pmnd.jpg);
+    width: 100%;
+    height: 130vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: multiply;
+}
+
+.cri{   
+    text-align: center;
+    margin-top: 250px;
+    color: white;
+    font-size: x-large;
+}
+
+.cri h3{
+    font-size: medium;
+    font-weight: lighter;
+}
+
+.isi-cri{
+    background-image: url(img/pmnd2.jpg);
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+    background-size: cover;
+    box-shadow: 0 0 800px white;
+    width: 100%;
+    height: 130vh;
+    margin-top: 400px;
+}
+
+.isiny-cri{
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    height: 350px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px ;
+    padding-bottom: 40px;
+    line-height: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.isiny-cri img{
+    width: 400px;
+    height: 300px;
+    border-radius: 20px;
+}
+
+.isinya{
+    padding-top: 50px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.klik{
+    padding: 10px;
+    justify-content: center;
+    display: flex;
+    color: #000000;
+    background-color: rgb(255, 255, 255);
+}
+
+/*slide cafe*/
+
+.body3{
+    background-image: url(img/cfbg.jpg);
+    width: 100%;
+    height: 130vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: multiply;
+}
+
+.isi-cri2{
+    background-image: url(img/cfbg2.jpg);
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+    background-size: cover;
+    box-shadow: 0 0 800px white;
+    width: 100%;
+    height: 130vh;
+    margin-top: 400px;
+}
+
+/*slide*/
+
+.body-list{
+    background-image: url(img/bgoke.jpg);
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.8);
+    background-blend-mode: multiply;
+    text-align: justify;
+}
+
+.body-list2{
+    background-image: url(img/bgoke2.jpg);
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: multiply;
+    text-align: justify;
+}
+
+.h-isi{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.isi-list{
+    background-color: rgba(255, 255, 255, 0.446);
+    width: 85%;
+    height: 400px;
+    margin-top: 100px;
+    margin-bottom: 110px;
+    border-radius: 20px;
+    display: flex;
+    padding: 20px;
+    gap: 40px;
+    line-height: 30px;
+}
+
+.isi-img{
+    width: 40%;
+    background-position: center;
+    background-size: cover;
+}
+
+
+.isi-txt{
+    width: 60%;
+    background-color: #00000076;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 20px;
+    height: 350px;
+}
+
+.btn-1{
+    width: 150px;
+    background-color: rgb(208, 208, 208);
+    text-align: center;
+    height: 30px;
+    border: 2px solid;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.btn-1 a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.tentang{
+    background-image: url(img/ALUNALUNTUGU1.jpg);
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: multiply;
+}
+
+.about{
+    justify-content: center;
+    display: flex;
+    margin-top: 250px;
+}
+
+.about h1{
+    color: white;   
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 100px;
+    text-shadow:  10px 2px 30px black;
+}
+
+.isi-about{
+    background-image: url(img/pmnnn.jpg);
+    background-size: cover;
+    background-color: rgba(0, 0, 0, 0.7 );
+    background-blend-mode: multiply;
+    height: 100vh;
+    width: 100%;
+}
+
+.isi-about1{
+    display: flex;
+    padding: 40px;
+    gap: 20px;
+    line-height: 25px;
+    text-align: justify;
+}
+
+.img2{
+    width: 40%;
+    border-radius: 20px;
+    margin-top:30px ;
+}
+
+.img2 img{
+    width: 100%;
+    height: 110%;
+    border-radius: 20px;
+    box-shadow: 0 0 20px;
+}
+
+.img2-isi{
+    border-radius: 15px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.4);
+    width: 60%;
+    box-shadow: 0 0 20px;
+}
+
+.isi-2{
+    margin-left: 30px;
+    margin-right: 30px;
+    line-height: 25px;
+    padding-top: 0;
+    text-align: justify;
+    text-align: justify;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 0 20px;
+}
+
+.aku{
+    background-image: url(img/kantor.jpg);
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.7);
+    background-blend-mode: multiply;
+    background-size: cover;
+    background-position: center; 
+    margin-top: 30px;
+}
+
+.aku-h3{
+    text-align: center;
+    padding: 50px;
+    letter-spacing: 5px;
+}
+
+.aku-h3 h3{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: orange;
+    text-shadow: 5px 2px 10px rgb(255, 255, 255);
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+.aku-p{
+    width: 600px;
+    text-align: center;
+    margin: auto;
+    line-height: 25px;
+    
+}
+
+.aku-p p{
+    background: linear-gradient(white, rgb(255, 208, 121));
+    -webkit-background-clip:  text;
+    -webkit-text-fill-color: transparent;
+}
+
+.aku-img{
+    width: 250px;
+    height: 400px;
+    margin: auto;
+    border-bottom-right-radius: 50px;
+    border-top-left-radius: 50px;
+    box-shadow: 0 0 20px white;
+}
+
+.aku-img img{
+    width: 250px;
+    height: 400px;
+    border-bottom-right-radius: 50px;
+    border-top-left-radius: 50px;
+}
